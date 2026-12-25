@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Model files
+models/*
+!models/.gitkeep
+
+# Datasets and uploaded content
+data/*
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
